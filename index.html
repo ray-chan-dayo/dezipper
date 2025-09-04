@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>URLからzipファイルを取得してファイルリストを返す</h1>
+    <input type="text" id="urlchan">
+    <button onclick="getData()">read url</button>
+
+    <div id="result_block" class="hidden">
+    <h3>Content :</h3>
+    <div id="result"></div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.slim.min.js" integrity="sha256-kmHvs0B+OpCW5GVHUNjv9rOmY0IvSIRcf7zGUDTDQM8=" crossorigin="anonymous"></script>
+    <script src="jszip/jszip.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
